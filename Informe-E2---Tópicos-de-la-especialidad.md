@@ -19,7 +19,7 @@ Primeramente se debe descargar el software de Arduino de la página web e instal
 ## Circuito N°1
 ### Código utilizado 
 * https://github.com/GerardoHV/GerardoHV/blob/master/Circuito%20N%C2%B0%201%20E2%20L2
-### Circuitos usados, realizado en TinkerCad
+### Circuitos usados, realizados y simulados en TinkerCad
 1. El primero corresponde al circuito simple con un led y una resistencia
 https://drive.google.com/file/d/1etxdY7D9JDcNpb-r3mnznwZQCs1nlSIz/view?usp=sharing
 1. El segundo corresponde al circuito con dos led conectados al mismo pin 13 pero usando el potenciometro 
