@@ -38,5 +38,5 @@ Se logra cumplir con los objetivos de la experiencia, se comprende la relación 
 
 
 # Referencias
-(1) https://www.arduino.cc/en/Main/Software
-(2) http://www.asifunciona.com/fisica/ke_led/ke_led_2.htm
+### (1) https://www.arduino.cc/en/Main/Software
+### (2) http://www.asifunciona.com/fisica/ke_led/ke_led_2.htm
