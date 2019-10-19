@@ -33,7 +33,7 @@ El segundo corresponde al circuito con dos led conectados al mismo pin 13 pero u
 #Qué es un led
 El LED, acrónimo de “Light Emitting Diode”, o diodo emisor de luz de estado sólido (solid state), constituye un tipo especial de semiconductor, cuya característica principal es convertir en luz la corriente eléctrica de bajo voltaje que atraviesa su chip. Desde el punto de vista físico un LED común se presenta como un bulbo miniaturizado, carente de filamento o de cualquier otro tipo de elemento o material peligroso, con la ventaja sobre otras tecnologías que no contamina el medio ambiente. De acuerdo con las características de funcionamiento de cada LED, el chip puede operar con una tensión o voltaje de polarización directa entre 1 y 4 V (volt) aproximadamente, con una corriente que fluctúa entre 10 y 40 mA (miliampere), que puede variar también de acuerdo con el tamaño y color de luz que emite cada uno en particular. La aplicación de un voltaje o corriente de trabajo por encima del valor establecido por el fabricante para cada diodo LED en particular puede llegar a acortar su vida útil, o también destruirlo.(2)
 
-#Conclusión
+# Conclusión
 Se logra cumplir con los objetivos de la experiencia, se comprende la relación de la placa con el software y cómo se realiza la ejecución del código. Uno de los puntos más difíciles es el código, es necesario familiarizarse más con los comandos y el lenguaje de programación del Arduino. En cuanto al potenciometro se logró comprender su funcionamiento ademas de comprender qué es un led. 
 
 
