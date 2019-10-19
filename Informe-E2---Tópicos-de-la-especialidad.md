@@ -15,24 +15,23 @@ Nombre: Gerardo Hernández Vivanco // Grupo: L2
 * Potenciometro
 * Cables
 # Procedimiento
-Primeramente se debe descargar el software de Arduino de la página web e instalarlo. Posterior a esto se identifican con el profesor las partes de la placa arduino.
+Primeramente se debe descargar el software de Arduino de la página web e instalarlo. Posterior a esto se identifican con el profesor las partes de la placa Arduino, ademas para el proceso de armado del circuito hay que saber como conectar en la protoboard donde las bandas laterales conducen la electricidad longitudinalmente, mientras que la celdas del centro conducen la electricidad transversalmente, en el caso del led se debe considerar que posee un positivo y negativo, esto se identifican por el largo de las patas, la para larga es el positivo y la corta es negativo, ademas otra forma de identificar es por el lado plano, este corresponde al negativo, en el arduino el GND corresponde a tierra y se conecta al negativo, los pines son positivos en este caso se usa el pin 13, la resistencia se ubica del lado positivo, aunque para esta caso especifico el pin 13 no requiere resistencia ya que la trae por defecto, aun así se utilizó pues los otros pines lo necesitan. Luego se procede a realizar el primer circuito como se muestra a continuación.
+
 ## Circuito N°1
-Corresponde al que se muestra en la fig. 1 posee un led  y una resistencia conectados al pin 13. La fig. 1 corresponde a lo realizado en la experiencia simulado en TinkerCAD. Para hacer funcionar este circuito se cargó en la placa el "código 1" que es un ejemplo que trae el software de arduino, se llama "Blink" y significa "parpadear", este código permite hacer que el led se prenda y se apague, el tiempo de apagado y de encendido se define en el código. Primero se conecta la placa vía USB al PC, se abre el software, luego se abre el código en ejemplos "blink". Por último se sube el código a la placa, esta parpadea y comienza a ejecutar el código automáticamente. 
+Corresponde al que se muestra en la fig. 1 posee un led  y una resistencia conectados al pin 13. La fig. 1 corresponde a lo realizado en la experiencia simulado en TinkerCAD. Para hacer funcionar este circuito se cargó en la placa el "código 1" que es un ejemplo que trae el software de arduino, se llama "Blink" y significa "parpadear", este código permite hacer que el led se prenda y se apague, el tiempo de apagado y de encendido se define en el código. Primero se conecta la placa vía USB al PC, se abre el software, luego se abre el código en ejemplos "blink". Por último se sube el código a la placa, esta parpadea indicando que se cargó correctamente y luego se comienza a ejecutar el código automáticamente. 
 
 ![fig.1](https://github.com/GerardoHV/GerardoHV/blob/master/Circuito%20N%C2%B01.jpg)
 
 ## Circuito N°2
-1. El segundo corresponde al circuito con dos led conectados al mismo pin 13 pero usando el potenciometro
+El segundo corresponde al circuito con dos led conectados al mismo pin 13 pero usando el potenciometro (fig. 2), para este caso se utilizó primero el código 1 y luego se cargo el código 2. Este circuito tiene la diferencia que el potenciometro permite pasar la energía de una ampolleta a otra. Luego de esto se cargó el código 2, este permite hacer parpadear la luz pero variando el tiempo de apagado dentro de un rango de tiempo, es decir, se define el tiempo de encendido/apagado y luego el código genera un aumento en el intervalo de tiempo, esto se realiza mediante un ciclo iterativo llamado "for"(ver código 2), ademas el ciclo posee un contador "i" que va aumentando por cada ciclo, ese contador multiplica la cantidad de tiempo definida inicialmente, el ciclo posee una condición para volver a ejecutarse, esta condición es definida por el usuario y corresponde al valor máximo que tomara nuestro contador "i" en esta caso es 30. 
 ![fig.2](https://github.com/GerardoHV/GerardoHV/blob/master/Circuito%20N%C2%B01.1.jpg)
-### Código utilizado 
+
+### Códigos utilizados 
 [Código 1](https://github.com/GerardoHV/GerardoHV/blob/master/Circuito%20N%C2%B0%201%20E2%20L2)
-
-### Circuitos usados, realizados y simulados en TinkerCad
- 
-
-## Circuito N°2
-
 [Código 2](https://github.com/GerardoHV/GerardoHV/blob/master/Circuito%20N%C2%B02%20E2%20L2)
+
+# 
+
 
 # Referencias
 * https://www.arduino.cc/en/Main/Software 
